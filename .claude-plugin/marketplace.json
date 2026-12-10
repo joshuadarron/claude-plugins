@@ -14,6 +14,11 @@
       "name": "daily-brief",
       "source": "./plugins/daily-brief",
       "description": "Nightly daily work brief plus a shared Notion tracker format"
+    },
+    {
+      "name": "dev-swarm",
+      "source": "./plugins/dev-swarm",
+      "description": "On-demand development swarm: routes, plans, fans out worktree workers, gates, reviews and integrates"
     }
   ]
 }
